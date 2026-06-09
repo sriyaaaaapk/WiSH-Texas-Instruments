@@ -3,6 +3,10 @@
 
 void printCalculatorMenu(void)
 {
-    /* TODO: Add a printf for your operation's menu item here (line 5) */
+    printf("\n===== Calculator Menu =====\n");
+    printf("1. Add\n");
+    printf("2. Subtract\n");
+    printf("3. Multiply\n");
+    printf("4. Divide\n");
     printf("5. Exit\n");
 }
